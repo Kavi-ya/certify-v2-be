@@ -165,7 +165,7 @@ def revoke_certificate(certificate_id: str, request: RevokeCertificateRequestMod
 	)
 
 	if not response.data:
-		raise ValueError("Failed to update certificate record")
+		raise RuntimeError("Failed to update certificate record")
 
 	audit_logger.info(
 		"certificate.revoke",
