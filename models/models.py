@@ -4,7 +4,7 @@ from datetime import datetime
 
 
 class AddTemplateRequestModel(BaseModel):
-	font_size: str
+	font_size: float = Field(gt=0)
 	font_color: str = Field(pattern=r'^#(?:[0-9a-fA-F]{3}){1,2}$')
 	name_x_pos: int
 	name_y_pos: int
